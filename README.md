@@ -1,5 +1,5 @@
 # Hi there 👋, I'm Ricardo Tapia
-## 🛡️ Analista de Ciberseguridad | Cybersecurity analyst
+## 🛡️ Analista Programador | Desarrollo de Sistemas y Aplicaciones
 ---
 Cuento con una base sólida en **Desarrollo de software, arquitectura de sistemas y programación**. 
 
